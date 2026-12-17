@@ -1,0 +1,93 @@
+/* ---------- STYLE.CSS: shared by all 3 pages ---------- */
+
+body {
+  font-family: "Poppins", sans-serif;   /* custom Google Font (imported in each HTML file) */
+  background: #fde29b;                  /* cream color */
+  color: #5a4a2e;                       /* brown text */
+  margin: 0;
+  text-align: center;
+}
+
+/* Top menu */
+nav {
+  background: #dea674;
+  padding: 14px;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+  margin: 0 12px;
+  text-decoration: none;
+}
+
+/* HOVER: the link changes when your mouse is on it */
+nav a:hover {
+  color: #5a4a2e;
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+img {
+  width: 160px;
+}
+
+/* ----- 3 paragraphs, each with its own CSS ----- */
+.p1 {
+  color: crimson;
+  font-size: 20px;
+}
+
+.p2 {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  width: 60%;
+  margin: 15px auto;
+}
+
+.p3 {
+  font-family: "Courier New", monospace;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* Lists */
+ul {
+  display: inline-block;
+  text-align: left;
+  font-size: 20px;
+}
+
+/* Buttons */
+button {
+  background: #e8554e;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* HOVER: the button grows and changes color */
+button:hover {
+  background: #b83a34;
+  transform: scale(1.1);
+}
+
+/* Footer at the bottom of every page */
+footer {
+  background: #dea674;
+  color: white;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: white;
+}
